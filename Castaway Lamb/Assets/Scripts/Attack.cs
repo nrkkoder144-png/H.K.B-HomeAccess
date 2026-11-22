@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class NewBehaviourScript : MonoBehaviour
+public class Attack : MonoBehaviour
 {
     public GameObject AttackBox;
     // Start is called before the first frame update
@@ -17,11 +17,14 @@ public class NewBehaviourScript : MonoBehaviour
         if (Input.GetKeyUp(KeyCode.Z)) 
         {
             AttackBox.SetActive(true);
-           
+            Invoke("Stop", 1f);
         }
 
         
     }
 
-   
+    void Stop()
+    {
+        AttackBox.SetActive(false);
+    }
 }

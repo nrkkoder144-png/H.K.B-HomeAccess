@@ -53,7 +53,7 @@ public class Playermovement : MonoBehaviour
 
         if (hit.collider != null && Input.GetKeyDown(KeyCode.Space))
         {
-            Debug.Log("hehe");
+            
             Vector3 velocity = rb.velocity;
             velocity.y = jumpForce;
             rb.velocity = velocity;
