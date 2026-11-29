@@ -35,7 +35,7 @@ public class Playermovement : MonoBehaviour
         {
             if (rb.velocity.y == 0)
             {
-                Vector2 newVelocity = new Vector2(rb.velocity.y, rb.velocity.y * 0.4f);
+                Vector2 newVelocity = new Vector2(rb.velocity.x, rb.velocity.y * 0.4f);
                 rb.velocity = newVelocity;
             }
         }
