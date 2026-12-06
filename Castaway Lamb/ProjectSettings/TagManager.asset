@@ -6,11 +6,12 @@ TagManager:
   tags:
   - Enemy
   - Attack
+  - Bot
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Enemy
   - Water
   - UI
   - 
