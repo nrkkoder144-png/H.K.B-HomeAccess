@@ -20,7 +20,7 @@ public class Botmovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Debug.Log(Physics2D.Raycast(transform.position, Vector2.right, 500, enemyLayer));
+       // Debug.Log(Physics2D.Raycast(transform.position, Vector2.right, 500, enemyLayer));
         if(Physics2D.Raycast(transform.position, Vector2.right, 5, enemyLayer)  /*xplayer.transform.position.x > transform.position.x*/)
         {
             rb.velocity = Vector2.zero;
